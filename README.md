@@ -4,8 +4,6 @@
 
 This repository contains a system-level MATLAB/Simulink and Simscape Battery model for designing, thermally validating, and charging a lithium-ion battery module. Developed as part of the **MathWorks / Coursera Electrified Systems Design Engineer** certification, the project models a 4P5S module built with **Panasonic UR18650ZTA** cylindrical cells, evaluates constant-power discharge and thermal limits, and tunes a Constant-Current / Constant-Voltage (CC-CV) charging algorithm.
 
-All three project milestones (Module Design, Discharge Behavior, and Charging) were validated in Simulink and passed their corresponding assessments with 100%.
-
 ## ⚙️ Design Requirements & Constraints
 
 ### Module Architecture (Part 1)
