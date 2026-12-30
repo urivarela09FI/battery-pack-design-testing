@@ -51,7 +51,7 @@ All three project milestones (Module Design, Discharge Behavior, and Charging) w
 ## 📐 System Architecture
 
 ### 1. Battery Builder Module Geometry & Properties
-![Battery Builder Module](battery_builder.jpg)
+![Battery Builder Module](battery_builder.png)
 
 *Caption: 3D layout and read-only properties of `ModuleUR1865` in the Battery Builder app (0.98 kg cumulative mass, 11.6 Ah nominal cumulative capacity, 214.6 Wh).*
 
